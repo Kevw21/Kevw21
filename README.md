@@ -20,7 +20,7 @@
 
 ###
 
-<p align="left" style="text-align: justify;"">💫<b>Introduction:</b><br>I'm Kevin Wangsa, a Computer Science undergraduate at Binus University, passionate about building intuitive web applications and leveraging AI to solve real-world challenges.<br>💼I'm currently interning as a Backend Developer at the Ministry of Housing and Residential Area (Kementrian PKP).</p>
+<p align="left" style="text-align: justify;"">💫<b>Introduction:</b><br>I'm Kevin Wangsa, a Computer Science Master's Student at Binus University, passionate about building intuitive web applications and leveraging AI to solve real-world challenges.
 
 ###
 
